@@ -5,14 +5,14 @@
   <p><em>Citizen Impact Concept</em></p>
 </div>
 
-MentorIA GovDesk is fundamentally designed to generate public value. While the technology is advanced, the core metrics of success for this project are measured in human impact.
+MentorIA GovDesk is designed to generate public value, and its success should be measured in outcomes for residents. The benefits below are the project's hypotheses: none has been measured yet, and measuring them is the purpose of the first pilot (see the [research methodology](../research/methodology.md)).
 
 ## 1. Democratizing Access to Services
 Navigating municipal regulations often requires specialized knowledge or the time to queue in government offices. MentorIA acts as an equalizer, allowing any citizen to interact with the government using natural language, regardless of their legal or technical literacy.
 
 ## 2. Reducing Administrative Friction ("Time Taxes")
 The "time tax" refers to the hidden costs citizens pay in time and frustration when dealing with bureaucracy. 
-By orchestrating workflows (like ticket generation and form validation) instantly via chat, the platform drastically cuts down the hours citizens spend trying to access services to which they are entitled.
+By orchestrating workflows (like ticket generation and form validation) instantly via chat, the platform aims to cut down the hours citizens spend trying to access services to which they are entitled.
 
 ## 3. Benefits to Municipalities
 - **Increased Capacity:** Routine inquiries are handled by the AI, freeing up human civil servants to handle complex cases that require empathy and human judgment.
