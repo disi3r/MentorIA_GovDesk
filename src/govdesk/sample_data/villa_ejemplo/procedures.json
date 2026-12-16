@@ -1,0 +1,53 @@
+[
+  {
+    "id": "reporte-averia",
+    "name": "Reporte de avería en alumbrado o vía pública",
+    "legal_basis": "ORD-01-2024",
+    "department": "Dirección de Obras Públicas Municipales",
+    "keywords": ["reportar", "reporte", "averia", "bache", "hoyo", "lampara", "alumbrado", "farol", "luz", "acera", "hundimiento", "poste"],
+    "fields": [
+      {"name": "tipo", "prompt": "¿Qué tipo de avería desea reportar?", "type": "choice", "choices": ["lámpara apagada", "bache", "acera rota", "otro"]},
+      {"name": "direccion", "prompt": "¿En qué dirección o punto de referencia se encuentra?", "type": "text", "min_length": 8},
+      {"name": "contacto", "prompt": "Indique un teléfono o correo para informarle el resultado.", "type": "contact", "pii": true}
+    ]
+  },
+  {
+    "id": "registro-negocio",
+    "name": "Registro de actividad comercial",
+    "legal_basis": "ORD-02-2024",
+    "department": "Registro Municipal de Actividades Comerciales",
+    "keywords": ["registrar", "registro", "negocio", "comercio", "colmado", "local", "abrir", "inscribir", "tienda", "salon", "cafeteria", "taller"],
+    "fields": [
+      {"name": "nombre_negocio", "prompt": "¿Cuál es el nombre del negocio?", "type": "text", "min_length": 2},
+      {"name": "actividad", "prompt": "¿Qué tipo de actividad realiza (por ejemplo: colmado, salón de belleza, taller)?", "type": "text", "min_length": 3},
+      {"name": "direccion", "prompt": "¿Cuál es la dirección del local?", "type": "text", "min_length": 8},
+      {"name": "responsable", "prompt": "¿Cuál es el nombre completo de la persona responsable?", "type": "text", "min_length": 5, "pii": true},
+      {"name": "cedula", "prompt": "¿Cuál es la cédula de la persona responsable? (11 dígitos)", "type": "cedula_do", "pii": true},
+      {"name": "telefono", "prompt": "¿Cuál es un teléfono de contacto?", "type": "phone", "pii": true}
+    ]
+  },
+  {
+    "id": "retiro-voluminosos",
+    "name": "Solicitud de retiro de residuos voluminosos",
+    "legal_basis": "ORD-03-2024",
+    "department": "Dirección de Aseo Urbano",
+    "keywords": ["retiro", "retirar", "recoger", "recogida", "recoleccion", "voluminosos", "mueble", "muebles", "colchon", "nevera", "electrodomestico", "poda", "ramas"],
+    "fields": [
+      {"name": "direccion", "prompt": "¿En qué dirección se debe retirar?", "type": "text", "min_length": 8},
+      {"name": "residuo", "prompt": "¿Qué desea que se retire (por ejemplo: un colchón, una nevera, ramas de poda)?", "type": "text", "min_length": 3},
+      {"name": "telefono", "prompt": "¿Cuál es un teléfono de contacto para coordinar la fecha?", "type": "phone", "pii": true}
+    ]
+  },
+  {
+    "id": "acceso-informacion",
+    "name": "Solicitud de acceso a la información pública",
+    "legal_basis": "REG-04-2024",
+    "department": "Oficina de Acceso a la Información",
+    "keywords": ["informacion", "publica", "acceso", "transparencia", "presupuesto", "contrato", "contratos", "nomina", "documento", "documentos", "datos"],
+    "fields": [
+      {"name": "solicitante", "prompt": "¿Cuál es su nombre completo?", "type": "text", "min_length": 5, "pii": true},
+      {"name": "descripcion", "prompt": "Describa con claridad la información que solicita.", "type": "text", "min_length": 15},
+      {"name": "correo", "prompt": "¿A qué correo electrónico debemos enviar la respuesta?", "type": "email", "pii": true}
+    ]
+  }
+]

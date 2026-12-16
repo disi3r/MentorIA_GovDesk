@@ -1,0 +1,8 @@
+{
+  "id": "villa-ejemplo",
+  "name": "Ayuntamiento de Villa Ejemplo",
+  "fictional": true,
+  "ticket_prefix": "VE",
+  "language": "es",
+  "human_channel": "la Oficina de Atención Ciudadana (ventanilla 1 del Palacio Municipal, lunes a viernes de 8:00 a 16:00)"
+}

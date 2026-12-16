@@ -3,3 +3,18 @@ docs/
 .env
 node_modules/
 .DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Local run data (may contain citizens' data: never commit)
+*.jsonl
+tickets.json
