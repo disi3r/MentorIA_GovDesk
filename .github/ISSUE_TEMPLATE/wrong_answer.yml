@@ -1,0 +1,18 @@
+name: Wrong or missing answer / Respuesta incorrecta o ausente
+description: The agent cited the wrong article, answered when it should not, or abstained when it should have answered
+labels: [retrieval]
+body:
+  - type: input
+    attributes:
+      label: Question / Pregunta
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Expected article, or "abstain" / Artículo esperado, o "abstenerse"
+      placeholder: ORD-02-2024, Art. 3
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What the agent answered / Qué respondió el agente

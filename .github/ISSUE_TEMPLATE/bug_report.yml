@@ -1,0 +1,18 @@
+name: Bug / Error
+description: Something does not work as documented / Algo no funciona como está documentado
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened? / ¿Qué ocurrió?
+      description: Include the command or message you sent and what you got back. Remove any personal data.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What did you expect? / ¿Qué esperaba?
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Version or commit, Python version, operating system

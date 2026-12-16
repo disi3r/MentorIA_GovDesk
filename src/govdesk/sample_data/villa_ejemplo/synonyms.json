@@ -1,0 +1,17 @@
+{
+  "costo": ["cuesta", "cuestan", "costar", "costos", "precio", "pagar", "pago", "paga", "pagan", "cobra", "cobran", "cobrar", "cobrarse", "tasa", "gratis", "gratuito", "gratuita", "gratuitas", "vale", "dinero"],
+  "plazo": ["plazos", "tiempo", "tarda", "tardan", "tardar", "demora", "demoran", "dias", "rapido", "pronto"],
+  "reparar": ["arreglar", "arreglan", "arreglo", "reparan", "repararse", "reparacion", "componer", "componen"],
+  "solicitar": ["pedir", "pido", "piden", "solicitud", "solicito", "solicite", "soliciten", "requerir", "tramitar"],
+  "requisito": ["requisitos", "requiere", "requieren", "necesita", "papeles", "documentos", "documentacion", "llevar", "presentar"],
+  "lampara": ["lamparas", "luz", "farol", "bombillo", "alumbrado"],
+  "bache": ["baches", "hoyo", "hoyos", "hueco", "huecos"],
+  "negocio": ["negocios", "comercio", "comercios", "local", "tienda", "empresa"],
+  "registro": ["registrar", "registrarse", "inscribir", "inscribirse", "inscripcion"],
+  "responder": ["respuesta", "contestar", "contestan", "responden"],
+  "voluminoso": ["voluminosos", "mueble", "muebles", "colchon", "colchones", "nevera", "electrodomestico", "electrodomesticos"],
+  "retirar": ["retiro", "retiran", "retiren", "recoger", "recogen", "recogida", "recoleccion", "llevarse", "botar"],
+  "multa": ["multas", "sancion", "sanciona", "castigo", "penalidad"],
+  "vigencia": ["vence", "vencimiento", "dura", "duracion", "valido", "validez", "renovar", "renovacion"],
+  "negar": ["negarse", "negarme", "niega", "niegan", "negativa", "denegada", "rechazan", "rechazo"]
+}

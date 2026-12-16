@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability / Vulnerabilidad de seguridad
+    url: https://github.com/disi3r/MentorIA_GovDesk/security/advisories/new
+    about: Report privately; do not open a public issue.

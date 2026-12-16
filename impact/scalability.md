@@ -2,14 +2,14 @@
 
 A core objective of MentorIA GovDesk is to build a system that can scale beyond a single municipal pilot. The architecture is designed for rapid deployment across diverse public administrations.
 
-## 1. Multi-Tenant Architecture
-The backend is designed so that multiple municipalities can use instances of the orchestration engine while maintaining strict data isolation.
+## 1. One instance per municipality
+Today each municipality runs its own instance with its own data folder, tickets and audit log, which gives data isolation by construction. A shared multi-tenant service is a possible later step, not something the current code provides.
 
-## 2. Localized Knowledge Bases (RAG)
-While the core agent logic remains consistent, the RAG (Retrieval Augmented Generation) system allows for rapid onboarding. A new municipality simply ingests its specific local regulations and ordinances into its dedicated vector database partition. The agent immediately grounds its behavior in those local rules without requiring core logic changes.
+## 2. A municipality is a folder of files
+The agent's logic is the same everywhere. Onboarding a municipality means writing its regulations, procedures and vocabulary in the [data format](../src/govdesk/sample_data/villa_ejemplo/README.md); no code changes and no model training are needed. The honest cost is editorial: converting regulations faithfully and keeping them current takes legal staff time.
 
 ## 3. National and International Expansion
-Because bureaucratic challenges are universal, the framework developed by IDECON 3x7 is designed to be language-agnostic and legally adaptable. The separation of the conversational layer from the local municipal backend APIs ensures that expanding to a new city—or even a new country—is primarily an integration and configuration exercise rather than a software rewrite.
+Because bureaucratic challenges are universal, the framework developed by IDECON 3x7 is intended to be legally adaptable. Language support is currently Spanish only: tokenisation, stop words, intent rules and messages would need work for other languages. The separation of the conversational layer from the local municipal backend APIs ensures that expanding to a new city—or even a new country—is primarily an integration and configuration exercise rather than a software rewrite.
 
 ---
 **[⬅️ Back to Public Value](public_value.md)** | **[Return to README](../README.md)**

@@ -1,36 +1,34 @@
 # Project Foundation: Civic Impact & Collaboration
 
-The MentorIA GovDesk repository is structured not merely as a codebase, but as a comprehensive blueprint for **civic technology transformation**. 
+MentorIA GovDesk is both working software and a blueprint for how a municipality can offer automated guidance without giving up legal certainty or accountability.
 
-Our foundation rests on three primary pillars intended to foster real-world impact and sustainable development.
+## 1. Municipal pilots
 
-## 1. Municipal Pilots
+The immediate goal is a first pilot with a real municipality, starting in read-only mode (answers only) and enabling request filing later. The [pilot guidelines](public-sector-integration/pilot_guidelines.md) describe the phases. A pilot should measure, at minimum:
 
-The immediate goal of MentorIA GovDesk is to move from conceptual architecture to **applied municipal pilots**. We are designing this system to be modular and secure, enabling local governments to deploy the AI assistant as a "digital front door" for specific, high-friction administrative procedures.
+- the share of questions answered with a citation versus questions with no legal basis,
+- completion and abandonment per procedure and per form field,
+- corrections made by public servants during human review.
 
-By conducting pilot programs, we aim to:
-- Validate the efficacy of Agentic AI in a real-world governmental context.
-- Measure reductions in wait times and incomplete application submissions.
-- Gather feedback from citizens to iteratively improve the natural language interface.
+The first two are already produced by `govdesk stats`.
 
-## 2. GovTech Collaboration
+## 2. Open collaboration
 
-Solving entrenched bureaucratic challenges requires ecosystem-wide cooperation. This repository serves as an entry point for:
+The code is open source under Apache 2.0, and the project needs more than programmers:
 
-- **Developers & Engineers:** To contribute to the open-source (where applicable) components of our orchestration logic and RAG pipelines.
-- **Civic Tech Labs & Startups:** To integrate existing GovTech solutions (case management, digital identity) with our AI orchestration layer.
-- **Public Servants:** To provide domain expertise on regulatory frameworks and internal municipal procedures.
+- **Developers:** retrieval, channels (web, WhatsApp, SMS), back-end connectors.
+- **Civic-tech organisations:** connecting existing case-management and identity systems through the `TicketingBackend` interface.
+- **Public servants and lawyers:** turning regulations into the data format and reviewing how they are explained.
 
-## 3. Applied Research & Grant Initiatives
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [GOVERNANCE.md](GOVERNANCE.md).
 
-MentorIA GovDesk is positioned as a serious, credible initiative ready for backing by major philanthropic and technological accelerators, such as the **Google.org Impact Challenge for AI for Government Innovation**.
+## 3. Applied research
 
-We use this repository to transparently document our:
-- **Scalability strategy** (from local pilots to national frameworks).
-- **AI Ethics & Governance** (ensuring auditable, bias-free, and privacy-respecting operations).
-- **Public Value Metrics** (how we quantify success in terms of citizen impact).
+IDECON 3x7 uses the project to study how constitutional guarantees (petition, access to information, due process) translate into software requirements. The [research methodology](research/methodology.md) lists the questions and what can already be measured. Results from pilots will be published in this repository.
 
-Through continuous applied research in the intersection of constitutional rights (driven by IDECON 3x7) and cutting-edge AI, we aim to redefine the standard of digital public service delivery.
+## 4. Sustainability
+
+The project seeks support from philanthropic and technology programmes for open-source and public-interest work. Its design keeps running costs low on purpose: the default mode needs no paid service, and any language model is optional and replaceable.
 
 ---
 **[⬅️ Back to README](README.md)** | **[Next: System Architecture ➡️](architecture/overview.md)**

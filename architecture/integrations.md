@@ -1,8 +1,14 @@
 # Integrations & Backend Connectivity
 
-For MentorIA GovDesk to orchestrate administrative workflows effectively, it must integrate deeply with existing municipal IT infrastructure.
+To file real requests, GovDesk must connect to the systems a municipality already runs.
 
-## Key Integration Points
+## What exists today
+
+One integration seam is implemented: the `TicketingBackend` protocol in [`src/govdesk/backends.py`](../src/govdesk/backends.py), with two methods (`create` and `get`). `LocalTicketing` is a mock that keeps tickets in memory or in a JSON file and is used by the demo and the tests. Connecting a real case-management system means implementing those two methods.
+
+Everything below is the **planned** integration map. None of it is implemented yet.
+
+## Planned Integration Points
 
 ### 1. Municipal Service Management Systems
 *   **Function:** Creating and updating service requests.
