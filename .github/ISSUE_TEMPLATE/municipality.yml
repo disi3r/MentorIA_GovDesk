@@ -1,0 +1,18 @@
+name: Municipality or pilot / Municipio o piloto
+description: You work with a municipality and want to try GovDesk, or you want to contribute a public regulation
+labels: [pilot]
+body:
+  - type: input
+    attributes:
+      label: Municipality and country / Municipio y país
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Which procedures cause the most friction? / ¿Qué trámites generan más fricción?
+  - type: textarea
+    attributes:
+      label: Are the regulations public, and where? / ¿La normativa es pública? ¿Dónde está?
+  - type: markdown
+    attributes:
+      value: Do not post personal data or internal documents here. / No publique aquí datos personales ni documentos internos.
