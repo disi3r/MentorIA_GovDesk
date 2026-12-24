@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://disier.tech"><img src="assets/disiertech_logo.png" alt="DisierTECH" width="120"></a>
+</p>
+
 <h1 align="center">MentorIA GovDesk</h1>
 
 <p align="center">
@@ -20,12 +24,12 @@
 <p align="center">
   <a href="#how-it-is-built"><img src="https://img.shields.io/badge/architecture-cited%20retrieval%20%2B%20guided%20workflows-8A2BE2?style=flat-square" alt="Architecture: cited retrieval and guided workflows"></a>
   <a href="FOUNDATION.md"><img src="https://img.shields.io/badge/focus-GovTech%20%7C%20AI%20for%20impact-success?style=flat-square" alt="Focus: GovTech and AI for impact"></a>
-  <a href="#leadership-and-partners"><img src="https://img.shields.io/badge/led%20by-DisierTECH-0b5ed7?style=flat-square" alt="Led by DisierTECH"></a>
+  <a href="https://disier.tech"><img src="https://img.shields.io/badge/led%20by-DisierTECH-0b5ed7?style=flat-square" alt="Led by DisierTECH"></a>
   <a href="https://idecon.org"><img src="https://img.shields.io/badge/in%20partnership%20with-IDECON%203x7-orange?style=flat-square" alt="In partnership with IDECON 3x7"></a>
 </p>
 
 <p align="center">
-  Led by <strong>DisierTECH</strong> · Lead developer: <a href="https://github.com/disi3r"><strong>Daniel Sánchez</strong></a> · In partnership with <a href="https://idecon.org"><strong>IDECON 3x7</strong></a>
+  Led by <a href="https://disier.tech"><strong>DisierTECH</strong></a> · Lead developer: <a href="https://github.com/disi3r"><strong>Daniel Sánchez</strong></a> · In partnership with <a href="https://idecon.org"><strong>IDECON 3x7</strong></a>
 </p>
 
 <p align="center">
@@ -173,7 +177,7 @@ We are looking for:
 
 ## Leadership and partners
 
-**DisierTECH leads MentorIA GovDesk.** It owns the product direction, the architecture, the releases and the day-to-day maintenance of this repository. The lead developer and lead maintainer is **Daniel Sánchez** ([@disi3r](https://github.com/disi3r)).
+**[DisierTECH](https://disier.tech) leads MentorIA GovDesk.** It owns the product direction, the architecture, the releases and the day-to-day maintenance of this repository. The lead developer and lead maintainer is **Daniel Sánchez** ([@disi3r](https://github.com/disi3r)).
 
 **[IDECON 3x7](https://idecon.org)** (Ideas Constitucionales), an institution dedicated to constitutional thought and the social and democratic rule of law, is the project's institutional partner. It contributes the constitutional and administrative-law research that defines what the assistant is allowed to say and do.
 

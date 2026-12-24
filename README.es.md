@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://disier.tech"><img src="assets/disiertech_logo.png" alt="DisierTECH" width="120"></a>
+</p>
+
 <h1 align="center">MentorIA GovDesk</h1>
 
 <p align="center">
@@ -13,12 +17,12 @@
   <a href="https://github.com/disi3r/MentorIA_GovDesk/actions/workflows/ci.yml"><img src="https://github.com/disi3r/MentorIA_GovDesk/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="#estado"><img src="https://img.shields.io/badge/estado-alfa-orange?style=flat-square" alt="Estado: alfa"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/licencia-Apache--2.0-blue?style=flat-square" alt="Licencia: Apache 2.0"></a>
-  <a href="#liderazgo-y-aliados"><img src="https://img.shields.io/badge/liderado%20por-DisierTECH-0b5ed7?style=flat-square" alt="Liderado por DisierTECH"></a>
+  <a href="https://disier.tech"><img src="https://img.shields.io/badge/liderado%20por-DisierTECH-0b5ed7?style=flat-square" alt="Liderado por DisierTECH"></a>
   <a href="https://idecon.org"><img src="https://img.shields.io/badge/en%20alianza%20con-IDECON%203x7-orange?style=flat-square" alt="En alianza con IDECON 3x7"></a>
 </p>
 
 <p align="center">
-  Liderado por <strong>DisierTECH</strong> · Desarrollador principal: <a href="https://github.com/disi3r"><strong>Daniel Sánchez</strong></a> · En alianza con <a href="https://idecon.org"><strong>IDECON 3x7</strong></a>
+  Liderado por <a href="https://disier.tech"><strong>DisierTECH</strong></a> · Desarrollador principal: <a href="https://github.com/disi3r"><strong>Daniel Sánchez</strong></a> · En alianza con <a href="https://idecon.org"><strong>IDECON 3x7</strong></a>
 </p>
 
 <p align="center">
@@ -73,7 +77,7 @@ Se aceptan issues y pull requests en español o inglés. Lea [CONTRIBUTING.md](C
 
 ## Liderazgo y aliados
 
-**DisierTECH lidera MentorIA GovDesk.** Tiene a su cargo la dirección del producto, la arquitectura, las versiones y el mantenimiento de este repositorio. El desarrollador y mantenedor principal es **Daniel Sánchez** ([@disi3r](https://github.com/disi3r)).
+**[DisierTECH](https://disier.tech) lidera MentorIA GovDesk.** Tiene a su cargo la dirección del producto, la arquitectura, las versiones y el mantenimiento de este repositorio. El desarrollador y mantenedor principal es **Daniel Sánchez** ([@disi3r](https://github.com/disi3r)).
 
 **[IDECON 3x7](https://idecon.org)** (Ideas Constitucionales) es el aliado institucional del proyecto. Aporta la investigación constitucional y de derecho administrativo que define lo que el asistente puede decir y hacer.
 
