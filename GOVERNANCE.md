@@ -1,6 +1,11 @@
 # Governance
 
-MentorIA GovDesk is an open-source project stewarded by [IDECON 3x7](https://idecon.org).
+MentorIA GovDesk is an open-source project led by **DisierTECH**, in partnership with [IDECON 3x7](https://idecon.org).
+
+- **DisierTECH** holds primary leadership: product direction, architecture, releases and maintenance of this repository.
+- **IDECON 3x7** (Ideas Constitucionales) is the institutional partner. It leads the constitutional and administrative-law research behind the project.
+
+The two organizations work side by side; primary leadership of the project rests with DisierTECH.
 
 ## Roles
 
@@ -9,9 +14,9 @@ MentorIA GovDesk is an open-source project stewarded by [IDECON 3x7](https://ide
 
 Current maintainers:
 
-| GitHub | Role |
-|---|---|
-| `disi3r` | Lead maintainer |
+| GitHub | Name | Organization | Role |
+|---|---|---|---|
+| [`disi3r`](https://github.com/disi3r) | Daniel Sánchez | DisierTECH | Lead developer and lead maintainer |
 
 ## Decisions
 

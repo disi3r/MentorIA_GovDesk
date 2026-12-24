@@ -4,6 +4,9 @@ Format follows [Keep a Changelog](https://keepachangelog.com/); versions follow 
 
 ## [Unreleased]
 
+### Changed
+- Project leadership: DisierTECH now leads MentorIA GovDesk, with Daniel Sánchez as lead developer, in partnership with IDECON 3x7. README, governance and package metadata updated.
+
 ### Added
 - First runnable version of the `govdesk` Python package:
   article-level retrieval (BM25 with synonym groups) with citations and abstention;

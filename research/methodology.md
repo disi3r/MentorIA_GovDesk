@@ -1,6 +1,6 @@
 # Research Methodology & Constitutional Focus
 
-IDECON 3x7 (Ideas Constitucionales) leads the research behind MentorIA GovDesk.
+IDECON 3x7 (Ideas Constitucionales) leads the research behind MentorIA GovDesk, working side by side with DisierTECH, which leads the project and builds the software.
 
 ## From constitutional guarantees to software requirements
 

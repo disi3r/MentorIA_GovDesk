@@ -9,7 +9,7 @@ description = "A grounded, auditable assistant for municipal public services."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "Apache-2.0" }
-authors = [{ name = "IDECON 3x7 and MentorIA GovDesk contributors" }]
+authors = [{ name = "Daniel Sánchez (DisierTECH)" }, { name = "IDECON 3x7 and MentorIA GovDesk contributors" }]
 keywords = ["govtech", "civic-tech", "rag", "public-services", "municipal"]
 classifiers = [
   "Development Status :: 3 - Alpha",
